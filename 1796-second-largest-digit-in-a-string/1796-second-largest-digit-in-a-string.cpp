@@ -12,7 +12,7 @@ public:
         int cnt=1,len=st.size();
 
         for (auto it:st) {
-            if (cnt==len-1) return int(it-'0');
+            if (cnt==len-1) return (it-'0');
             cnt++;
         }
 
